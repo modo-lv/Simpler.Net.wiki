@@ -1,1 +1,1 @@
-.
+Contains classes, methods, fixes, improvments and utilities for .NET WPF (Windows Presentation Foundation).
