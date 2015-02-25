@@ -1,3 +1,3 @@
 * [[Home]]
 * [[Simpler.Net.Wpf]]
-	* [[SimplerWindow|Simple.Net.Wpf.SimplerWindow]]
+	* [[SimplerWindow|Simpler.Net.Wpf.SimplerWindow]]
